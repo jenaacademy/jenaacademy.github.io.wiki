@@ -75,11 +75,62 @@ pip install whitenoise gunicorn
 これで必要なライブラリは揃いました。
 
 
-### 5. 
+### 5. デプロイに必要ファイルを作る
+
+新たに作るファイルは、3つあります。
+
+Procfile / runtime.txt / requirements.txt  
+
+それぞれのファイルの作成場所とコードです。
+
+#### Procfile
+プロジェクトルートに作成します。使用するサーバーをherokuに知らせます。
+
+Procfile
+```
+web: gunicorn プロジェクト名.wsgi --log-file -
+
+# 例
+web: gunicorn ohno-django-first-app.wsgi --log-file -
+```
+
+### runtime.txt
+
+プロジェクトルートに作成します。アプリで使用しているpythonのバージョンをherokuに知らせます。
+runtime.txt
+
+```
+python-3.7.6 (3.7.6は、あなたのpythonバージョン)
+```
 
 
-### 6. 
+### requirements.txt
 
+プロジェクトルートに作成します。herokuにどのライブラリを使用しているのか知らせるために使います。
+requirements.txtはターミナルで下のように実行します。
+
+```
+pip freeze > requirements.txt
+もしくは
+pip3 freeze > requirements.txt
+```
+
+コマンドを実行するとrequirements.txtを自動で作成します。その中に、現在入っている仮想環境でインストールしたライブラリを記述してくれます。
+
+これで必要になるファイルは以上です。
+
+
+### 6. settings.pyの編集
+
+DEBUG を Falseにして、ALLOWED_HOSTSにherokuのURLと開発環境のURLだけを許可するようにしましょう。
+
+本番環境のstaticやassetsの読み込みも追加しましょう。
+
+herokuのURLの確認の仕方はターミナルでheroku apps:infoと実行しましょう。
+
+```
+$ heroku apps:info
+```
 
 
 
