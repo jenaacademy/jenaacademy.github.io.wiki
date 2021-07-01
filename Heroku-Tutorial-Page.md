@@ -4,6 +4,39 @@
 
 ## 手順
 
+### 0. 事前準備 pip （または pip3） のインストール
+
+pip （または pip3） をインストールしておいてください。
+
+ターミナルにて、 `pip --version` でバージョンが表示されれば、インストールできてます。
+
+```
+$ pip3 --version                                                                                                                                              
+pip 21.1.1 from /usr/local/lib/python3.9/site-packages/pip (python 3.9)
+```
+
+#### 【参考情報】
+
+#### ▼ Windows
+『Python pipでインストールする(Windows) | ITSakura』
+(https://itsakura.com/python-pipinstall )
+
+『pip: Python環境構築ガイド - python.jp』
+(https://www.python.jp/install/windows/pip.html )
+
+『windows10でpipが使えるようになるまで(python3.6) - Qiita』
+(https://qiita.com/huushihi/items/c7f578bf51c0017c9076 )
+
+『pip を Windows10(64bit版) ダウンロード＆インストール 手順 | WEPICKS!』
+(https://wepicks.net/weplog-pip_win10/ )
+
+
+#### ▼ Mac
+
+『pip: Python環境構築ガイド - python.jp』
+(https://www.python.jp/install/macos/pip.html )
+
+
 ### 1. Heroku アカウントの作成
 
 『Heroku | Sign up』
