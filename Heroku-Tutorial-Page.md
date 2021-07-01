@@ -68,7 +68,7 @@ Djangoを使用して作成したアプリケーションを、置く場所（he
 $ heroku create アプリ名
 
 # 例
-$ heroku create ohno-django-first-app
+$ heroku create sample-django
 ```
 
 を使用することで、自由に名前を決めることができます。
@@ -125,7 +125,7 @@ Procfile
 web: gunicorn プロジェクト名.wsgi --log-file -
 
 # 例
-web: gunicorn ohno-django-first-app.wsgi --log-file -
+web: gunicorn sample-django.wsgi --log-file -
 ```
 
 ### runtime.txt
@@ -134,7 +134,7 @@ web: gunicorn ohno-django-first-app.wsgi --log-file -
 runtime.txt
 
 ```
-python-3.7.6 (3.7.6は、あなたのpythonバージョン)
+python-3.7.6 (3.7.6 は、大野のpythonバージョン)
 ```
 
 
