@@ -80,22 +80,23 @@ $ heroku list
 ```
 
 
-### 4. デプロイで必要なライブラリをインストール
+### 4. デプロイで必要なサンプルアプリを clone し、必要なライブラリをインストール
 
-Djangoには便利なライブラリdjango-herokuがあるのですが、今回は使用しません。（気になる方は調べてみてください）
+Djangoには便利なライブラリ `django-heroku` があるのですが、今回は使用しません。（気になる方は調べてみてください）
 
-django-herokuの代わりにwhitenoiseとgunicornをインストールします。
+`django-heroku` の代わりに `whitenoise` と `gunicorn` をインストールします。
 
-Djangoでは元来、本番環境で静的ファイルがサポートされていませんが、whitenoiseをインストールすることで解決してくれます。
+Django では元来、本番環境で静的ファイルがサポートされていませんが、whitenoise をインストールすることで解決してくれます。
 
 ```
-# アプリ用フォルダを作成
-# 例
-$ mkdir ohno-django-first-app
+# サンプル Django アプリを自分の Github リポジトリに fork 
+
+# fork 後 clone する
+$ git clone https://github.com/HaraShun/sample-django.git
 
 # アプリ用フォルダ内に移動
 # 例
-$ cd ohno-django-first-app
+$ cd sample-django
 ```
 
 ターミナルで下のコマンドを実行します。
@@ -155,15 +156,10 @@ pip3 freeze > requirements.txt
 
 ### 6. settings.pyの編集
 
-DEBUG を Falseにして、ALLOWED_HOSTSにherokuのURLと開発環境のURLだけを許可するようにしましょう。
+これ以降の手順は、以下を参考に進める
 
-本番環境のstaticやassetsの読み込みも追加しましょう。
-
-herokuのURLの確認の仕方はターミナルでheroku apps:infoと実行しましょう。
-
-```
-$ heroku apps:info
-```
+『Djangoで作る初めてのウェブアプリケーション（番外編）herokuデプロイ｜Taku｜note』
+(https://note.com/takuya814/n/n209dd3c95496#8gwmg )
 
 
 
