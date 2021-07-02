@@ -21,19 +21,19 @@ pip 21.1.1 from /usr/local/lib/python3.9/site-packages/pip (python 3.9)
 『Python pipでインストールする(Windows) | ITSakura』
 (https://itsakura.com/python-pipinstall )
 
-『pip: Python環境構築ガイド - python.jp』
+『pip: Python環境構築ガイド - python.jp』  
 (https://www.python.jp/install/windows/pip.html )
 
-『windows10でpipが使えるようになるまで(python3.6) - Qiita』
+『windows10でpipが使えるようになるまで(python3.6) - Qiita』  
 (https://qiita.com/huushihi/items/c7f578bf51c0017c9076 )
 
-『pip を Windows10(64bit版) ダウンロード＆インストール 手順 | WEPICKS!』
+『pip を Windows10(64bit版) ダウンロード＆インストール 手順 | WEPICKS!』  
 (https://wepicks.net/weplog-pip_win10/ )
 
 
 #### ▼ Mac
 
-『pip: Python環境構築ガイド - python.jp』
+『pip: Python環境構築ガイド - python.jp』  
 (https://www.python.jp/install/macos/pip.html )
 
 
@@ -64,17 +64,17 @@ https://dashboard.heroku.com/apps
 
 以降は ↓ の手順を参考に Python アプリをデプロイしていきます
 
-『Heroku スターターガイド (Python) | Heroku Dev Center』
+『Heroku スターターガイド (Python) | Heroku Dev Center』  
 (https://devcenter.heroku.com/ja/articles/getting-started-with-python#-3 )
 
 
 ## 参考記事
 
-『Djangoで作る初めてのウェブアプリケーション（番外編）herokuデプロイ｜Taku｜note』
+『Djangoで作る初めてのウェブアプリケーション（番外編）herokuデプロイ｜Taku｜note』  
 (https://note.com/takuya814/n/n209dd3c95496)
 
-『DjangoアプリをHerokuにデプロイする方法 - Qiita』
+『DjangoアプリをHerokuにデプロイする方法 - Qiita』  
 (https://qiita.com/frosty/items/66f5dff8fc723387108c)
 
-『ジャンゴ(django)プロジェクトをヘロク(Heroku)へアップロードする - ジャンゴ(django)プロジェクトを実際サービスで使うためヘロク(Heroku)サービスへアップロードしてウェブサービスを提供する方法について説明します。』
+『ジャンゴ(django)プロジェクトをヘロク(Heroku)へアップロードする - ジャンゴ(django)プロジェクトを実際サービスで使うためヘロク(Heroku)サービスへアップロードしてウェブサービスを提供する方法について説明します。』  
 (https://dev-yakuza.posstree.com/django/heroku/)
