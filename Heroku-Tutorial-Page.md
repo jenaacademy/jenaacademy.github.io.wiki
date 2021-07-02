@@ -18,7 +18,7 @@ pip 21.1.1 from /usr/local/lib/python3.9/site-packages/pip (python 3.9)
 #### 【参考情報】
 
 #### ▼ Windows
-『Python pipでインストールする(Windows) | ITSakura』
+『Python pipでインストールする(Windows) | ITSakura』  
 (https://itsakura.com/python-pipinstall )
 
 『pip: Python環境構築ガイド - python.jp』  
@@ -39,13 +39,13 @@ pip 21.1.1 from /usr/local/lib/python3.9/site-packages/pip (python 3.9)
 
 ### 1. Heroku アカウントの作成
 
-『Heroku | Sign up』
+『Heroku | Sign up』  
 (https://signup.heroku.com/ )
 
 
 ### 2. Heroku CLI のインストール
 
-『The Heroku CLI | Heroku Dev Center』
+『The Heroku CLI | Heroku Dev Center』  
 (https://devcenter.heroku.com/articles/heroku-cli )
 
 heroku Toolbeltのインストールが完了したら、ターミナルからherokuに下のコマンドでログインします。
@@ -57,7 +57,7 @@ emailとpasswordを求められたら、heroku新規登録時のemailとpassword
 
 これでheroku側の準備が整いました。
 
-▼ ダッシュボード画面にアクセスし、いまは何も無いことを確認しましょう
+▼ ダッシュボード画面にアクセスし、いまは何も無いことを確認しましょう  
 https://dashboard.heroku.com/apps
 
 ### 3. herokuにアプリを作成
