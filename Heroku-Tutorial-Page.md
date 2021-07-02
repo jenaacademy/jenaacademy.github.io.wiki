@@ -57,111 +57,15 @@ emailとpasswordを求められたら、heroku新規登録時のemailとpassword
 
 これでheroku側の準備が整いました。
 
+▼ ダッシュボード画面にアクセスし、いまは何も無いことを確認しましょう
+https://dashboard.heroku.com/apps
 
 ### 3. herokuにアプリを作成
 
-Djangoを使用して作成したアプリケーションを、置く場所（herokuアプリ上）を作ります。
+以降は ↓ の手順を参考に Python アプリをデプロイしていきます
 
-ターミナルで以下コマンドを実行しましょう。
-
-```
-$ heroku create アプリ名
-
-# 例
-$ heroku create sample-django
-```
-
-を使用することで、自由に名前を決めることができます。
-
-アプリが作成できたらheroku listコマンドで確認してみましょう。
-
-```
-$ heroku list
-```
-
-
-### 4. デプロイで必要なサンプルアプリを clone し、必要なライブラリをインストール
-
-Djangoには便利なライブラリ `django-heroku` があるのですが、今回は使用しません。（気になる方は調べてみてください）
-
-`django-heroku` の代わりに `whitenoise` と `gunicorn` をインストールします。
-
-Django では元来、本番環境で静的ファイルがサポートされていませんが、whitenoise をインストールすることで解決してくれます。
-
-```
-# サンプル Django アプリを自分の Github リポジトリに fork 
-
-# fork 後 clone する
-$ git clone https://github.com/HaraShun/sample-django.git
-
-# アプリ用フォルダ内に移動
-# 例
-$ cd sample-django
-```
-
-ターミナルで下のコマンドを実行します。
-gunicornは本番環境で使用するサーバーです。
-
-```
-pip install whitenoise gunicorn
-```
-
-これで必要なライブラリは揃いました。
-
-
-### 5. デプロイに必要ファイルを作る
-
-新たに作るファイルは、3つあります。
-
-Procfile / runtime.txt / requirements.txt  
-
-それぞれのファイルの作成場所とコードです。
-
-#### Procfile
-プロジェクトルートに作成します。使用するサーバーをherokuに知らせます。
-
-Procfile
-```
-web: gunicorn プロジェクト名.wsgi --log-file -
-
-# 例
-web: gunicorn sample-django.wsgi --log-file -
-```
-
-### runtime.txt
-
-プロジェクトルートに作成します。アプリで使用しているpythonのバージョンをherokuに知らせます。
-runtime.txt
-
-```
-python-3.7.6 (3.7.6 は、大野のpythonバージョン)
-```
-
-
-### requirements.txt
-
-プロジェクトルートに作成します。herokuにどのライブラリを使用しているのか知らせるために使います。
-requirements.txtはターミナルで下のように実行します。
-
-```
-pip freeze > requirements.txt
-もしくは
-pip3 freeze > requirements.txt
-```
-
-コマンドを実行するとrequirements.txtを自動で作成します。その中に、現在入っている仮想環境でインストールしたライブラリを記述してくれます。
-
-これで必要になるファイルは以上です。
-
-
-### 6. settings.pyの編集
-
-これ以降の手順は、以下を参考に進める
-
-『Djangoで作る初めてのウェブアプリケーション（番外編）herokuデプロイ｜Taku｜note』
-(https://note.com/takuya814/n/n209dd3c95496#8gwmg )
-
-
+『Heroku スターターガイド (Python) | Heroku Dev Center』
+(https://devcenter.heroku.com/ja/articles/getting-started-with-python#-3 )
 
 
 ## 参考記事
